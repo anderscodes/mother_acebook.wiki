@@ -1,4 +1,5 @@
-Welcome to the acebook-java-template wiki!
+Welcome to the Mother-Book wiki.
+You can learn more, following the links below.
 
 1. [Setting Up Junit Test For Intelli J](https://github.com/anderscodes/mother_acebook/wiki/Setting-up-Junit-Test-For-IntelliJ)
 
