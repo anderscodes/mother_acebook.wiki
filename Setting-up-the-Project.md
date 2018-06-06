@@ -37,10 +37,15 @@ You may encounter a few additional setup hurdles to overcome.
 The most common issue our team faced when setting up the project was having the correct Java version installed. This repo needs Java8 in order to work, as Lombok (a tool that generates getters, setters, constructors, toString, hash, equals, and other things) doesn't get along with Java9 or Java10 very well.
 
 ### Check your Java Version:
+
 `java -version`
 
-### Removing Java10 (if installed not via Homebrew):
-- Open your terminal and type in the following two lines:
+### Removing Java10:
+
+- If Java10 was installed using Homebrew, run the following command in the terminal:
+- `brew cask uninstall java`
+
+- If you did not install using Homebrew, open your terminal and type in the following two lines:
 - `sudo rm -fr /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin`
 - `sudo rm -fr /Library/PreferencePanes/JavaControlPanel.prefpane`
 - Remove the JDK:
@@ -48,14 +53,13 @@ The most common issue our team faced when setting up the project was having the 
 - Then use “ls” at the prompt to see if there is anything in there. If there is, type in the following (and use the TAB key to make the shell complete the file name):
 - `sudo rm -rf jdk1`
 
-If Java10 was installed using Homebrew, run the following command in the terminal:
-`brew cask uninstall java`
-
-### Getting Java8: 
+### Getting Java8:
+ 
 (if you removed it or never had it)
 - `brew cask install java8`
 
 ### See -acebook in action:
+
 - You should now be able run the Application in IntelliJ, go to http://localhost:8080/ and see the bare bones of acebook! Hooray!
 - You may need to re-download the repo at this stage if you're still encountering any issues
 - If you're not able to run the Application from IntelliJ, try running it from the command line:
