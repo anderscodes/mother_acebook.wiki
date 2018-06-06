@@ -39,7 +39,7 @@ The most common issue our team faced when setting up the project was having the 
 ### Check your Java Version:
 `java -version`
 
-### Removing Java10:
+### Removing Java10 (if installed not via Homebrew):
 - Open your terminal and type in the following two lines:
 - `sudo rm -fr /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin`
 - `sudo rm -fr /Library/PreferencePanes/JavaControlPanel.prefpane`
@@ -47,6 +47,9 @@ The most common issue our team faced when setting up the project was having the 
 - `cd /Library/Java/JavaVirtualMachines`
 - Then use “ls” at the prompt to see if there is anything in there. If there is, type in the following (and use the TAB key to make the shell complete the file name):
 - `sudo rm -rf jdk1`
+
+If Java10 was installed using Homebrew, run the following command in the terminal:
+`brew cask uninstall java`
 
 ### Getting Java8: 
 (if you removed it or never had it)
