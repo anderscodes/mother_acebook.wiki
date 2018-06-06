@@ -1,6 +1,8 @@
 Welcome to the acebook-java-template wiki!
 
-Setting up a Java project file with Junit testing in Intelli J
+###Setting up a Java project file with Junit testing in Intelli J
+
+
 Intelli J is a development environment which is integrated for Java. It gives you suggestions when writing code, has code completion and reliable refactoring tools, making writing code more efficient.
 
 Though, an introduction to a new IDE did come with its' challenges. Below, is a step by step guide on how to set up a FizzBuzz project for someone who is a beginner to both Intelli J and Junit, just as we were beginners at the start of this project.
