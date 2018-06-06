@@ -1,6 +1,6 @@
 Welcome to the acebook-java-template wiki!
 
-###Setting up a Java project file with Junit testing in Intelli J
+## Setting up a Java project file with Junit testing in Intelli J
 
 
 Intelli J is a development environment which is integrated for Java. It gives you suggestions when writing code, has code completion and reliable refactoring tools, making writing code more efficient.
