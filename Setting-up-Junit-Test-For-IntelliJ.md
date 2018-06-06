@@ -1,5 +1,3 @@
-Welcome to the acebook-java-template wiki!
-
 ## Setting up a Java project file with Junit testing in Intelli J
 
 
