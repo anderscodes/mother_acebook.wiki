@@ -1,1 +1,0 @@
-![](https://github.com/anderscodes/mother_acebook/blob/image_for_MVP/MVP%20MODEL.jpg)
