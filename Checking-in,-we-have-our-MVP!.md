@@ -18,3 +18,12 @@ In narrowing down the user stories to model the MVP, we decided that the feature
 To help us plan the MVP we created a diagram of the views:
 
 ![](https://github.com/anderscodes/mother_acebook/blob/image_for_MVP/MVP%20MODEL.jpg)
+
+Each view shows the page layout, and the buttons that link (with red arrows) to the paths of the next page. We decided that to fulfil the user stories we would need a **User** class - that deals with the sign up and sign in, and a **post** class that allows users to create posts. From this, we were able to delegate the three main user stories to three pairs in the group:
+
+1. **Users can sign up** - Create React signup path, Create signup form, React inserts data into DB, DB explore
+2. **Users can sign in** - Create React signin path, Create signin form, Authenticate sign in
+3. **Users can post** - Create React post path, Create React post form
+
+At this point our MVP planning feels solidified, as eager as we are to begin building there is still a lot of research to be carried out. The next steps are to explore, research and implement databases, jest and react paths!
+
