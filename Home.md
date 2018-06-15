@@ -7,5 +7,5 @@ You can learn more, following the links below.
 
 3. [Forms in React](https://github.com/anderscodes/mother_acebook/wiki/Forms-in-React)
 
-4. [Checking in, we have our MVP!] (https://github.com/anderscodes/mother_acebook/wiki/Checking-in,-we-have-our-MVP!)
+4. [Checking in, we have our MVP!](https://github.com/anderscodes/mother_acebook/wiki/Checking-in,-we-have-our-MVP!)
 
